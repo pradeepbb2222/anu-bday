@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <title>For The HR 🙏</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="OlleHudgi.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </head>
+
+  <body>
+    <div id="balloonArea"></div>
+    <!-- First Section -->
+    <div class="container fadeInStart" id="firstSection">
+      <h1>HR.. Yen gottha? Yeno ond maadini nodu ningoskara.. </h1>
+      <button onclick="enterFullscreenAndStart()">
+        Click if you're ready ✨
+      </button>
+    </div>
+
+    <!-- Second Section -->
+    <div class="container hidden" id="secondSection">
+      <img src="birthdayBanner.png" id="bannerImage" />
+      <h1 id="birthdayText">Happy Birthday, HR 🎂</h1>
+      <button id="cakeBtn" onclick="showCakeSection()" style="display: none">
+        Let’s move on to the cake cutting ceremony!! 🔪. Don't worry!! It's
+        egg-less and virtual 😁
+      </button>
+    </div>
+
+    <!-- Cake Section -->
+    <div class="container hidden" id="cakeSection">
+      <h1>Welcome to Cake Cutting Ceremony 🎂</h1>
+
+      <div class="cake-container">
+        <img src="cake-full.png" id="cakeFull" />
+
+        <img src="cake-left.png" id="cakeLeft" />
+
+        <img src="cake-right.png" id="cakeRight" />
+      </div>
+      <p id="cakeInstruction">Tap the cake to cut it 🔪</p>
+
+      <button id="memoryBtn" class="hidden" onclick="showMemory()">
+        One look back to our journey 👉
+      </button>
+    </div>
+
+    <!-- Memory Section -->
+    <div class="container hidden" id="memorySection">
+      <h1>The Journey</h1>
+
+      <div class="memory-container">
+        <div class="memory-card">
+          <p>
+            BCVS Presentation — That’s where everything started. The moment we
+            first got to know each other...
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            Our First Call — Sitting in the IS Seminar Hall, out of nowhere I called you..
+        </div>
+
+        <div class="memory-card">
+          <p>
+            That Freaking Moment — Calling you while you were at home and Avani picked the call.. 😅
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            First Fun Trip & Photoshoot — Zoo and Karanji Lake and I could get to see your legendary poses for the first time.. 🫣
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            The Respect Moment — The night before the C Programming internals.. 🫡
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            All Those Trips — From Karanji lake to Srirangapatna 😊
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            Bus Stand Meetups — Those early morning meets infront of Ladies Rest Room!! 😂
+        </div>
+
+        <div class="memory-card">
+          <p>
+            Dialogue Inventory — "Paapdor sikkre jana bidthara", "Galeej", "Jenuthuppa", "Addilla" 🙏
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <p>
+            Being my Towel — Always understood and helped me in my hard times.. 😊
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <button id="finalBtn" class="hidden" onclick="showFinalSection()">
+      One Last Message 💛
+    </button>
+
+    <!-- Final Message Section -->
+<div class="container hidden" id="finalSection">
+
+  <h1 id="finalMessage">
+
+    Happy Birthday Once Again, HR 🎂💛  
+    <br><br>
+
+    From BCVS Presentation  
+    to Bus Stand Meetups,  
+    from C Programming discussions  
+    to all those unforgettable trips...
+
+    <br><br>
+
+    Every moment became a memory  
+    I will always value.
+
+    <br><br>
+
+    Thank you for being part of this journey,  
+    and for all the moments  
+    that made life more meaningful.
+
+    <br><br>
+
+    Wishing you happiness, success,  
+    and many more beautiful memories ahead and
+    Thank you for always being there HR!! ❤️
+  </h1>
+
+</div>
+    <audio id="bgMusic" loop>
+      <source src="bday.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="HR.js"></script>
+  </body>
+</html>

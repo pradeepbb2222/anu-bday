@@ -1,0 +1,637 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #FDEBFF, #FFDDE1, #FFF5D1);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: absolute;
+    transition: opacity 0.8s ease;
+    opacity: 1;
+    z-index: 1;
+}
+
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+}
+
+button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background-color: #F8C8DC;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #FFD580;
+}
+
+
+#birthdayText {
+    margin-top: 120px;
+}
+
+
+/* Page Load Animation */
+.fadeInStart {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeStart 1.2s ease forwards;
+}
+
+@keyframes fadeStart {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Birthday Reveal */
+.revealUp {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: revealUpAnim 1s ease forwards;
+}
+
+@keyframes revealUpAnim {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animated Background */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+}
+
+.fadeOut {
+    animation: fadeOutAnim 0.8s ease forwards;
+}
+
+@keyframes fadeOutAnim {
+    to {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+
+
+#bannerImage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    z-index: 2;
+    opacity: 0;
+}
+
+.floatBanner {
+    animation: riseUp 4s ease-out forwards;
+}
+
+@keyframes riseUp {
+    0% {
+        transform: translate(-50%, -50%);
+        opacity: 0;
+    }
+    30% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -140%);
+        opacity: 1;
+    }
+}
+
+#balloonArea {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#secondSection {
+    position: relative;
+    z-index: 1;
+}
+
+.balloon {
+    position: absolute;
+    bottom: -150px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    opacity: 0.9;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-50vh) translateX(30px) rotate(5deg);
+    }
+    100% {
+        transform: translateY(-120vh) translateX(-30px) rotate(-5deg);
+    }
+}
+
+@keyframes heroEntrance {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+.heroText {
+    animation: heroEntrance 1.2s ease forwards;
+}
+
+#cakeBtn {
+    margin-top: 25px;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    
+}
+
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #FDEBFF, #FFDDE1, #FFF5D1);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: absolute;
+    transition: opacity 0.8s ease;
+    opacity: 1;
+    z-index: 1;
+}
+
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+}
+
+button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background-color: #F8C8DC;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #FFD580;
+}
+
+
+#birthdayText {
+    margin-top: 120px;
+}
+
+
+/* Page Load Animation */
+.fadeInStart {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeStart 1.2s ease forwards;
+}
+
+@keyframes fadeStart {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Birthday Reveal */
+.revealUp {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: revealUpAnim 1s ease forwards;
+}
+
+@keyframes revealUpAnim {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animated Background */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+}
+
+.fadeOut {
+    animation: fadeOutAnim 0.8s ease forwards;
+}
+
+@keyframes fadeOutAnim {
+    to {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+
+
+#bannerImage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    z-index: 2;
+    opacity: 0;
+}
+
+.floatBanner {
+    animation: riseUp 4s ease-out forwards;
+}
+
+@keyframes riseUp {
+    0% {
+        transform: translate(-50%, -50%);
+        opacity: 0;
+    }
+    30% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -140%);
+        opacity: 1;
+    }
+}
+
+#balloonArea {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#secondSection {
+    position: relative;
+    z-index: 1;
+}
+
+.balloon {
+    position: absolute;
+    bottom: -150px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    opacity: 0.9;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-50vh) translateX(30px) rotate(5deg);
+    }
+    100% {
+        transform: translateY(-120vh) translateX(-30px) rotate(-5deg);
+    }
+}
+
+@keyframes heroEntrance {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+.heroText {
+    animation: heroEntrance 1.2s ease forwards;
+}
+
+#cakeBtn {
+    margin-top: 25px;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    
+}
+
+
+
+.fadeInButton {
+    animation: buttonFade 0.8s ease forwards;
+}
+
+@keyframes buttonFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.cake-container {
+  position: relative;
+  width: 300px;
+  margin: 20px auto;
+}
+
+.cake-container img {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Hide halves initially */
+
+#cakeLeft,
+#cakeRight {
+  display: none;
+}
+
+#cakeInstruction {
+  margin-top: 150px;
+  font-size: 18px;
+  margin-bottom: 40px; /* leaves space for next button */
+}
+
+
+/* Cake positioning */
+
+.cake-container {
+  position: relative;
+  width: 280px;
+  height: 220px;
+  margin: 140px auto 30px auto; /* pushes cake clearly downward */
+}
+
+/* Stack images */
+
+.cake-container img {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+}
+
+/* Hide halves initially */
+
+#cakeLeft,
+#cakeRight {
+  display: none;
+}
+
+/* Split animations */
+
+@keyframes moveLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-160px); }
+}
+
+@keyframes moveRight {
+  from { transform: translateX(0); }
+  to { transform: translateX(160px); }
+}
+
+.split-left {
+  animation: moveLeft 0.9s forwards;
+}
+
+.split-right {
+  animation: moveRight 0.9s forwards;
+}
+
+#celebrationText {
+  margin-top: 40px;
+  font-size: 22px;
+  color: #444;
+  opacity: 0;
+}
+
+#memoryBtn {
+  margin-top: 30px;
+  opacity: 0;
+}
+
+/* Show animation */
+
+.fadeInElement {
+  animation: fadeInSmooth 1s ease forwards;
+}
+
+@keyframes fadeInSmooth {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#memorySection h1 {
+
+  margin-top: 100px;
+
+}
+
+/* Memory Section Layout */
+.memory-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 120px;
+
+  margin-top: 120px;   /* pushes memories downward */
+
+  align-items: center;
+
+  max-height: 70vh;    /* allows scrolling */
+  overflow-y: auto;    /* enables vertical scroll */
+}
+
+.memory-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.memory-container::-webkit-scrollbar-thumb {
+  background: #F8C8DC;
+  border-radius: 10px;
+}
+
+.memory-card {
+  width: 320px;
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+
+  opacity: 0;
+  transform: translateY(40px);
+
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* Smooth reveal */
+
+.showMemoryCard {
+  animation: memoryRise 1s ease forwards;
+}
+
+@keyframes memoryRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#finalBtn {
+
+  position: fixed;
+
+  bottom: 30px;
+  right: 30px;
+
+  padding: 14px 26px;
+
+  border-radius: 30px;
+
+  z-index: 10;
+
+  opacity: 0;
+
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+
+}
+
+#finalMessage {
+
+  font-size: 24px;
+
+  line-height: 1.6;
+
+  max-width: 600px;
+
+  margin: 120px auto;
+
+  opacity: 0;
+
+  transform: translateY(20px);
+
+  animation: finalRise 1.5s ease forwards;
+
+}
+
+@keyframes finalRise {
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
